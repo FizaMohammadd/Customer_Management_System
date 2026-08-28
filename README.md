@@ -14,15 +14,7 @@ from the Streamlit application.
 
 ### Architecture
 
-User
-  ↓
-Streamlit Frontend
-  ↓
-FastAPI 
-  ↓
-SQLAlchemy
-  ↓
-MySQL Database
+User --> Streamlit Frontend --> FastAPI --> SQLAlchemy --> MySQL Database
 
 ### ✨ Features
 - 📋 View all customers
