@@ -47,19 +47,20 @@ User --> Streamlit Frontend --> FastAPI --> SQLAlchemy --> MySQL Database
 | Delete customer | DELETE      | `/customers/{customer_id}` |
 
 ### 📂 Project Structure
+```text
 Customer_Management_System/
 │
 ├── app.py
 │   └── Streamlit frontend
 │
 ├── main.py
-│   └── FastAPI Fast API and CRUD operations
+│   └── FastAPI backend and CRUD endpoints
 │
 ├── database.py
-│   └── MySQL and SQLAlchemy database connection
+│   └── SQLAlchemy/MySQL database connection
 │
 ├── requirements.txt
-│   └── Project dependencies
+│   └── Python dependencies
 │
 ├── README.md
 │   └── Project documentation
@@ -141,8 +142,6 @@ password = os.getenv("DB_PASSWORD")
 The .env file is excluded from Git using:
 - .env
 in .gitignore.
-
-.
 
 ### 🎯 What I Learned
 Through this project, I practiced:
