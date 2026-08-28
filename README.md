@@ -69,6 +69,7 @@ Customer_Management_System/
     └── Prevents sensitive files from being committed
 
 The .env file is intentionally excluded from GitHub because it contains database credentials.
+```
 
 ### ⚙️ Setup and Installation
 1. Clone the Repository
